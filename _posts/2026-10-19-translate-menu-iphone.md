@@ -7,7 +7,7 @@ title_lines:
   - your iPhone
 subtitle: "Point your camera at one dish at a time and keep the original name beside the price."
 date: 2026-10-19 00:00:00 +0300
-updated: 2026-12-13 20:54:00 +0200
+updated: 2026-12-13 20:53:04 +0200
 reading_time: 6
 cta_title: |-
   Bring a little understanding

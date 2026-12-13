@@ -4,7 +4,7 @@ title_lines: [Chinese phrases, for travel —, a Mandarin, starter kit]
 description: Useful Mandarin Chinese phrases for travel, with simplified characters and pinyin for greetings, prices and directions, plus a written-address backup for China.
 subtitle: "Save a hotel address in Chinese, practise the Mandarin request and learn what to show a driver when you can’t follow the reply."
 date: 2026-11-12 09:01:07 +0200
-updated: 2026-12-13 20:54:00 +0200
+updated: 2026-12-13 20:53:04 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Mainland China
