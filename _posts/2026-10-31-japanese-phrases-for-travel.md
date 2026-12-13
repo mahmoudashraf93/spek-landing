@@ -2,9 +2,9 @@
 title: Japanese phrases for travel
 title_lines: [Japanese phrases, for travel]
 description: Useful Japanese phrases for travel, with Japanese script and romaji for greetings, prices, directions and getting help when you cannot follow the reply.
-subtitle: Start politely, keep the Japanese text handy, and ask one question at a time.
+subtitle: "Check whether a train stops at your station, then learn how to ask someone to repeat the answer."
 date: 2026-10-31 09:00:36 +0200
-updated: 2026-10-31 09:00:36 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Japan
@@ -28,6 +28,10 @@ sources:
 The first Japanese phrases to learn for travel are **sumimasen** (“excuse me”), **arigatō gozaimasu** (“thank you”), and **wakarimasen** (“I don't understand”). Add **doko desu ka?** for asking where something is and **ikura desu ka?** for asking its price. Keep the Japanese writing next to the romanization so you can show a phrase if speaking becomes difficult.
 
 This is a starter kit for short interactions. It will not prepare you to understand every reply. A good travel phrase list should help you pause and clarify as well as ask questions.
+
+## How do I check my train in Japan?
+
+Show **この電車は京都駅に止まりますか？** (“Does this train stop at Kyoto Station?”). Replace **京都駅** with the station name from your ticket. Keep **駅** once at the end of the name. The train’s final destination can be different from your stop.
 
 <h2 id="polite-basics">Start politely with greetings and thanks</h2>
 

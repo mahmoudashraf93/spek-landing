@@ -2,9 +2,9 @@
 title: French phrases for travel in France
 title_lines: [French phrases, for travel, in France]
 description: "Useful French phrases for travel in France: greet politely, order at a café, ask for the bill, read basic signs and clarify a reply you did not understand."
-subtitle: From bonjour to l’addition, a practical set of phrases for your first day in France.
+subtitle: "Order a coffee in France and recognise the question that comes before you pay."
 date: 2026-11-03 09:05:22 +0200
-updated: 2026-11-03 09:05:22 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: France
@@ -35,6 +35,10 @@ sources:
 The French travel phrases to learn first are **bonjour**, **merci**, **s'il vous plaît**, **excusez-moi**, **parlez-vous anglais ?**, and **je ne comprends pas**. For a café visit, add **un café, s'il vous plaît** and **l'addition, s'il vous plaît**. Learn a short exchange you can use, then keep the written phrases nearby for everything else.
 
 This guide focuses on everyday requests in France. It gives you a way to begin an interaction and recover when you cannot follow the answer, without needing to memorise a whole conversation.
+
+## How do I say “to go” in French?
+
+Listen for **Sur place ou à emporter ?** The barista is asking whether you are staying or taking your order away. Say **Sur place, merci** to stay or **À emporter, merci** to take it with you. You may see the same two choices on a kiosk.
 
 <h2 id="greetings">Open with a greeting</h2>
 

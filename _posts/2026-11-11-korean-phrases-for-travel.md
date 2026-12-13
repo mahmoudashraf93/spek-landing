@@ -2,9 +2,9 @@
 title: Korean phrases for travel in South Korea
 title_lines: [Korean phrases, for travel, in South Korea]
 description: Basic Korean phrases for travel, with Hangul and romanization for polite greetings, prices, café requests and asking for help during a trip to South Korea.
-subtitle: Polite endings, short requests, and Korean writing you can show when speaking gets difficult.
+subtitle: "Spot the takeaway button on a kiosk and practise a polite request in Korean."
 date: 2026-11-11 09:04:58 +0200
-updated: 2026-11-11 09:04:58 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: South Korea
@@ -29,6 +29,10 @@ sources:
 For travel in South Korea, start with **annyeonghaseyo** (“hello”), **gamsahamnida** (“thank you”), **sillyehamnida** (“excuse me”), and **eolmayeyo?** (“how much is it?”). Keep **Hangul**, the Korean writing, beside the romanization so you can show the phrase if speaking does not work.
 
 Polite wording is useful for a first meeting. Learn a complete expression with its ending rather than copying the shortest version from an informal conversation or entertainment clip.
+
+## How do I order takeaway in Korea?
+
+Look for **포장** (pojang) on the screen. At the counter, try **포장해 주세요** (pojanghae juseyo), “Please pack it to go.” If the cashier asks **포장이세요?**, they are checking whether you want takeaway. **네** (ne) means yes.
 
 <h2 id="polite">Learn polite greetings as whole phrases</h2>
 

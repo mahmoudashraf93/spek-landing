@@ -2,9 +2,9 @@
 title: Italian phrases for travel
 title_lines: [Italian phrases, for travel]
 description: Learn useful Italian phrases for travel with pronunciation hints, café orders, train-station words and simple ways to ask for help in Italy.
-subtitle: A small phrase kit for ordering a coffee, finding your train, and understanding what comes next.
+subtitle: "Find your train platform in Italy and recognise a change on the departures board."
 date: 2026-10-30 22:55:00 +0200
-updated: 2026-10-30 22:55:00 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Travel phrases
 feature: Italy
@@ -34,6 +34,10 @@ sources:
 For a first trip to Italy, learn **buongiorno**, **grazie**, **scusi**, **per favore**, **parla inglese?**, and **non capisco**. Then add the phrases for your actual plans: a café order, a restaurant bill, and a question about the train platform.
 
 You do not need to memorise a long list before leaving. Pick a few lines you can say, and keep the rest visible on your phone. A written phrase is useful when a busy station or café makes listening difficult.
+
+## What does “binario” mean at an Italian station?
+
+**Binario** is the track number. If you see **cambio binario**, check the board again for a change of track. Ask **Da quale binario parte il treno per Roma?** (“Which platform does the train to Rome leave from?”). Match the train number on your ticket as well as the destination.
 
 <h2 id="start-here">Six Italian phrases to learn first</h2>
 

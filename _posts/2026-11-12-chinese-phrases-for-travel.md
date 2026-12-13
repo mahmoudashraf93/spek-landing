@@ -2,9 +2,9 @@
 title: Chinese phrases for travel — a Mandarin starter kit
 title_lines: [Chinese phrases, for travel —, a Mandarin, starter kit]
 description: Useful Mandarin Chinese phrases for travel, with simplified characters and pinyin for greetings, prices and directions, plus a written-address backup for China.
-subtitle: A Mandarin phrase kit with Chinese characters you can show, and pinyin you can practise before the trip.
+subtitle: "Save a hotel address in Chinese, practise the Mandarin request and learn what to show a driver when you can’t follow the reply."
 date: 2026-11-12 09:01:07 +0200
-updated: 2026-11-12 09:01:07 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Mainland China
@@ -27,6 +27,10 @@ sources:
 ---
 
 For a trip to mainland China, start with Mandarin **nǐ hǎo** (“hello”), **xièxie** (“thank you”), **qǐngwèn…** (“excuse me, may I ask…”), and **duōshao qián?** (“how much is it?”). Save the Chinese characters as well as the pinyin. Showing the written phrase or destination is a useful fallback when tones or a fast reply get in the way.
+
+## Can I show a taxi driver my hotel address in Chinese?
+
+Save **请送我到这个地址。** (Qǐng sòng wǒ dào zhège dìzhǐ.) It means “Please take me to this address.” Put the hotel’s Chinese name and street address on the next line. Copy both from your booking, including the district. Two branches of the same hotel can be miles apart.
 
 <h2 id="scope">What this Chinese phrase kit covers</h2>
 
