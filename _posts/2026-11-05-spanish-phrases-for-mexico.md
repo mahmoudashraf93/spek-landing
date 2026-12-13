@@ -4,7 +4,7 @@ title_lines: [Spanish phrases, for Mexico]
 description: "Practical Spanish phrases for Mexico: greetings, food orders, prices, payment questions and transport, with useful Mexican vocabulary and simple clarification phrases."
 subtitle: "Ask where to meet your driver and recognise a common pickup message in Mexico."
 date: 2026-11-05 09:05:35 +0200
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Mexico
@@ -38,7 +38,7 @@ Keep the phrase text visible on your phone. Local names, numbers and booking det
 
 **Ya llegué** means “I’m here.” If there are several entrances, ask **¿En cuál entrada está?** (“Which entrance are you at?”). Send the name on the sign you can see. “Left” and “right” change depending on which way each of you is facing.
 
-[Read a Spanish pickup message in English (swap languages first)]({{ '/translate/english-to-spanish/' | relative_url }}).
+[Read a Spanish pickup message in English]({{ '/translate/spanish-to-english/' | relative_url }}).
 
 <h2 id="greetings">Start with polite, reusable Spanish</h2>
 
