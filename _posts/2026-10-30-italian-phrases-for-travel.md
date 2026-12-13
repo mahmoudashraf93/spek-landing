@@ -4,7 +4,7 @@ title_lines: [Italian phrases, for travel]
 description: Learn useful Italian phrases for travel with pronunciation hints, café orders, train-station words and simple ways to ask for help in Italy.
 subtitle: "Find your train platform in Italy and recognise a change on the departures board."
 date: 2026-10-30 22:55:00 +0200
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 6
 topic: Travel phrases
 feature: Italy
@@ -38,6 +38,8 @@ You do not need to memorise a long list before leaving. Pick a few lines you can
 ## What does “binario” mean at an Italian station?
 
 **Binario** is the track number. If you see **cambio binario**, check the board again for a change of track. Ask **Da quale binario parte il treno per Roma?** (“Which platform does the train to Rome leave from?”). Match the train number on your ticket as well as the destination.
+
+[Prepare a station question in Italian]({{ '/translate/english-to-italian/' | relative_url }}).
 
 <h2 id="start-here">Six Italian phrases to learn first</h2>
 
