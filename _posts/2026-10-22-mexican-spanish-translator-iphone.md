@@ -5,9 +5,9 @@ title_lines:
   - translator apps
   - for iPhone
 description: Compare Mexican Spanish translator options on iPhone with Apple, Google, SpanishDictionary and Spek. Understand regional wording, audio settings, and offline limits.
-subtitle: Choose for the task — a quick phrase, a regional word, or a conversation in Mexico.
+subtitle: "Work out what a pickup message means in Mexico and when to check a regional word."
 date: 2026-10-22 01:15:12 +0300
-updated: 2026-10-22 01:15:12 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Language & dialects
 feature: Mexican Spanish
@@ -62,6 +62,12 @@ For a short written message, try our [free English to Spanish translator]({{ '/t
 - **Read a menu or sign:** use a photo or camera workflow. Our [iPhone menu guide]({{ '/blog/translate-menu-iphone/' | relative_url }}) explains the available methods.
 
 Spek is our app. This guide compares documented features and workflows; we have not measured which app produces the most accurate Mexican Spanish.
+
+### What does “paso por ti” mean in a text?
+
+A friend writes **Paso por ti a las ocho**. In a pickup arrangement, that means “I’ll pick you up at eight.” If the meeting point is unclear, reply **¿En la entrada del hotel?** (“At the hotel entrance?”). A translation of **paso** alone misses the arrangement.
+
+[Paste the full Spanish message to read it in English (swap languages first)]({{ '/translate/english-to-spanish/' | relative_url }}).
 
 <h2 id="regional-settings">Three settings that can mean different things</h2>
 

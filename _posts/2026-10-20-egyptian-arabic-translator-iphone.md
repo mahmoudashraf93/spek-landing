@@ -1,9 +1,9 @@
 ---
 title: "Egyptian Arabic translator apps for iPhone: what to choose"
 description: Compare Apple Translate, Google Translate, Egyptian Arabic Translator, and Spek for Egyptian Arabic on iPhone. Check dialect choices, voice, text, and offline needs.
-subtitle: Choose for the conversation you need, from a quick Arabic phrase to everyday Egyptian speech.
+subtitle: "Use one Cairo meeting-point question to see how an app handles everyday Egyptian Arabic."
 date: 2026-10-20 14:19:29 +0300
-updated: 2026-10-20 14:19:29 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Language & dialects
 feature: Egyptian Arabic
@@ -14,7 +14,7 @@ image_caption: An illustrated pause for conversation in Cairo. AI-generated edit
 cta_title: |-
   Choose the language.
   Make the connection.
-product_note: Spek publishes this guide and is one of the options included. Apple and Google features follow their official documentation, checked on 20 October 2026. The specialist app’s features are developer claims from its App Store listing. Spek’s country choices and voice controls were checked against its app source. This is a documentation-based comparison, not a hands-on accuracy test or independent ranking. No example translations or native-speaker quality scores are claimed. Features, purchases, and availability can change by version or storefront.
+product_note: Spek publishes this guide and is one of the options included. Apple and Google features follow their official documentation, checked on 20 October 2026. The specialist app’s features are developer claims from its App Store listing. Spek’s country choices and voice controls were checked against its app source. This is a documentation-based comparison, not a hands-on accuracy test or independent ranking. The example illustrates a dialect distinction. It has not been independently reviewed by a native speaker. Features, purchases, and availability can change by version or storefront.
 sections:
   - id: choose-an-option
     title: Quick choices
@@ -54,6 +54,12 @@ Here is a practical starting point:
 - **Country-specific choices alongside voice and photo translation:** consider [Spek](#spek), our app. Egyptian Arabic is one of its many language and dialect choices.
 
 This shortlist compares documented workflows. We have not run a controlled accuracy test, so we do not name an overall winner or score one app’s Egyptian Arabic above another’s.
+
+### Does the translator understand Masri?
+
+Try **هنتقابل فين؟** (“Where are we meeting?”). A more formal Arabic version is **أين سنلتقي؟**. Both ask the same question. Try translating the first one into English, then check whether the app can also produce conversational Egyptian wording in the other direction. Understanding a dialect and writing it are separate skills.
+
+[Compare with the general Arabic translator]({{ '/translate/english-to-arabic/' | relative_url }}).
 
 <h2 id="egyptian-or-standard-arabic">Egyptian Arabic and Modern Standard Arabic serve different situations</h2>
 

@@ -5,9 +5,9 @@ title_lines:
   - How to translate
   - a menu on
   - your iPhone
-subtitle: Start with the tools already on your iPhone, then choose an app if you need one.
+subtitle: "Point your camera at one dish at a time and keep the original name beside the price."
 date: 2026-10-19 00:00:00 +0300
-updated: 2026-10-19 01:56:00 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 cta_title: |-
   Bring a little understanding
@@ -56,6 +56,10 @@ sources:
 - **Want to read a translation alongside your chosen image in Spek:** use [Spek’s Image tab](#translate-a-menu).
 
 Check that your menu’s language and the language you want to read are supported by the method you choose. Reading a few dish names does not require the same workflow as translating a whole page.
+
+### What if the translated dish has the wrong price?
+
+Frame a single row of the menu. **小份** means a small portion and **大份** a large one. If two prices appear beside the same dish, check which size sits above each column. Keep the original photo so you can point to the dish and size together.
 
 <h2 id="apple-tools">Use Apple’s built-in tools</h2>
 

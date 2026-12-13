@@ -6,9 +6,9 @@ title_lines:
   - translator apps
   - for iPhone
 description: Choose a European Portuguese translator for iPhone. Compare DeepL, Google, Apple and Spek for messages, speech and photos in Portugal, with regional and offline limits.
-subtitle: Choose Portuguese for Portugal, then check the words, the voice, and the task.
+subtitle: "Check whether a translation fits Portugal using a train message you might actually receive."
 date: 2026-10-27 00:54:53 +0300
-updated: 2026-10-27 00:54:53 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Language & dialects
 feature: Portuguese for Portugal
@@ -70,6 +70,12 @@ Before choosing a European Portuguese translator, decide what you need to do:
 A language selector, a microphone setting, and a speaker voice can control different parts of the process. Finding “Portugal” in one setting does not establish what happens in all the others. Likewise, a Brazil label alone does not demonstrate that a translation will be incomprehensible in Portugal.
 
 Spek is our app. This guide explains documented choices and limitations; it does not establish which service translates European Portuguese most accurately.
+
+### What would a train delay look like in Portuguese?
+
+**O comboio está atrasado** means “The train is late.” In Portugal, look for **comboio** on travel notices. If your app gives you **trem**, check whether Brazilian Portuguese is selected. One word is a useful clue, though it cannot tell you how well the app handles speech.
+
+[Translate a station announcement into European Portuguese]({{ '/translate/english-to-european-portuguese/' | relative_url }}).
 
 <h2 id="deepl">DeepL: check the output variety for written messages</h2>
 

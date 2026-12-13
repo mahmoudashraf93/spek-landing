@@ -2,9 +2,9 @@
 title: Portuguese phrases for travel in Portugal
 title_lines: [Portuguese phrases, for travel, in Portugal]
 description: "Learn useful Portuguese phrases for Portugal: greetings, café bills, hotel reservations, tickets and European Portuguese words such as comboio and autocarro."
-subtitle: Everyday requests for Portugal, with words to recognise at breakfast, on a bus, and at the station.
+subtitle: "Ask for a return ticket, recognise the question that follows and order a coffee in European Portuguese."
 date: 2026-11-04 09:00:16 +0200
-updated: 2026-11-04 09:00:16 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Portugal
@@ -31,6 +31,12 @@ sources:
 For travel in Portugal, start with **bom dia**, **por favor**, **obrigado / obrigada**, **desculpe**, and **fala inglês?** Add **a conta, por favor** for the bill, **um bilhete** for a ticket, and **onde fica…?** to ask where a place is. These requests give you a small, useful European Portuguese phrase kit for your first day.
 
 If you learned Brazilian Portuguese, keep using what you know. For this trip, add the Portugal vocabulary you will see on signs and hear around your bookings. You do not need to replace everything you have learned to ask for a coffee or directions.
+
+## How do I buy a train ticket in Portugal?
+
+At the ticket window, try **Um bilhete para Sintra, por favor** (“One ticket to Sintra, please”). If you hear **Só ida ou ida e volta?**, the clerk is asking “One way or return?” Answer **Só ida** for one way or **Ida e volta** for a return. Replace Sintra with the destination on your itinerary.
+
+[Practise your route in European Portuguese]({{ '/translate/english-to-european-portuguese/' | relative_url }}).
 
 <h2 id="basics">Start with polite basics</h2>
 

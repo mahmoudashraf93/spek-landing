@@ -6,9 +6,9 @@ title_lines:
   - conversation
   - on iPhone
 description: Translate a conversation on iPhone with Apple Translate, Google Translate, or Spek. Set up two languages, take turns, check speech recognition, and prepare for offline use.
-subtitle: Set up one phone, take a short turn, and give the other person time to reply.
+subtitle: "Ask one question, check what the phone heard and give the other person a clear turn to reply."
 date: 2026-10-29 01:26:06 +0300
-updated: 2026-10-29 01:26:06 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Everyday translation
 feature: In-person conversations
@@ -66,6 +66,10 @@ sources:
 Put the phone where both people can read it and the microphone can pick up the current speaker. Confirm who speaks which language, set a comfortable volume, and ask the other person to pause while the translated result plays.
 
 This guide covers people talking together in the same place. For a phone call, FaceTime call, or AirPods listening session, [check the separate requirements below](#calls-and-airpods).
+
+### How can I avoid a mix-up over a number?
+
+“Which platform does the train to Kyoto leave from?” is easier to check on screen than a question about the platform, departure time and ticket price all at once. Wait for the reply, then show the number back to the speaker. If the station is noisy, type the destination and let the other person type the number.
 
 <h2 id="apple-conversation">Apple Translate: use Conversation and Face to Face</h2>
 

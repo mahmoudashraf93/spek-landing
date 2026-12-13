@@ -2,9 +2,9 @@
 title: Egyptian Arabic phrases for travel
 title_lines: [Egyptian Arabic, phrases for travel]
 description: Useful Egyptian Arabic phrases for a trip to Egypt, with Arabic script and reading aids for greetings, prices and asking for help, plus speaker and listener gender notes.
-subtitle: Everyday Masri for a greeting, a price, and a clear way to say you did not understand.
+subtitle: "Ask a price in Cairo and recognise the difference between the price of one item and the total."
 date: 2026-11-10 01:56:37 +0200
-updated: 2026-11-10 01:56:37 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Egypt
@@ -29,6 +29,10 @@ sources:
 ---
 
 For a trip to Egypt, start with **ahlan** (“hello”), **shukran** (“thank you”), **law samaht** (“please / excuse me,” to a man), **bikaam da?** (“how much is this?”), and **ana mish faahim / faahma** (“I don't understand”). Keep the Arabic text alongside the reading aid so you can show it when pronunciation or listening gets difficult.
+
+## How do I ask “How much is this?” in Egypt?
+
+Point to one item and ask **ده بكام؟** (da bikaam?). For everything together, ask **كله بكام؟** (kollo bikaam?). If you speak Spanish, think “¿Cuánto cuesta esto?” versus “¿Cuánto cuesta todo?”. In Chinese, the same distinction is **这个多少钱？** versus **一共多少钱？**. The browser tool uses general Arabic, so keep these Egyptian lines handy.
 
 <h2 id="masri">Use everyday Egyptian Arabic for everyday exchanges</h2>
 

@@ -2,9 +2,9 @@
 title: Spanish phrases for travel in Spain
 title_lines: [Spanish phrases, for travel, in Spain]
 description: Spanish phrases for a trip to Spain, including polite requests, restaurant bills, transport tickets, useful signs and words you may know differently from Latin America.
-subtitle: A phrase kit for cafés, ticket counters, and the moment someone answers faster than you expected.
+subtitle: "Buy a ticket in Spain and recognise the follow-up question about your return trip."
 date: 2026-11-01 09:02:59 +0200
-updated: 2026-11-01 09:02:59 +0200
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Spain
@@ -35,6 +35,12 @@ sources:
 For a trip to Spain, start with **hola**, **por favor**, **gracias**, **perdone**, **¿habla inglés?**, and **no entiendo**. Then learn **la cuenta, por favor** for the bill and **un billete** for a transport ticket. These small requests are easier to practise than a long list of words unrelated to your itinerary.
 
 Keep the Spanish line and its English meaning together on your phone. You can point to the phrase when a crowded café or unfamiliar accent makes speaking difficult.
+
+## What does “ida y vuelta” mean?
+
+**¿Solo ida o ida y vuelta?** means “One way or return?” For a return ticket to Toledo, ask for **Un billete de ida y vuelta a Toledo, por favor**. If you only need to get there, use **solo ida**.
+
+[Translate your travel plans into Spanish]({{ '/translate/english-to-spanish/' | relative_url }}).
 
 <h2 id="first-phrases">Begin a short conversation</h2>
 

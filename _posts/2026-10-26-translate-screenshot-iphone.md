@@ -5,9 +5,9 @@ title_lines:
   - a screenshot
   - on your iPhone
 description: Translate a saved screenshot on iPhone with Photos, Apple Translate, Google Translate, or Spek. Follow the steps and fix missing Translate controls or unreadable text.
-subtitle: Read the message, booking detail, or app screen you already saved.
+subtitle: "Translate a saved screenshot in Photos, then try a smaller selection if a booking time or button label looks wrong."
 date: 2026-10-26 00:57:04 +0300
-updated: 2026-10-26 00:57:04 +0300
+updated: 2026-12-13 20:30:00 +0200
 reading_time: 6
 topic: Everyday translation
 feature: Screenshots
@@ -59,6 +59,12 @@ A screenshot is useful when the words are trapped inside an image: a booking not
 Start with a screenshot saved as an **image in Photos**. On an iPhone with Face ID, press and quickly release the side and volume-up buttons together. On an iPhone with a Home button, use Home and the side button. Save the capture to Photos; Apple's [screenshot guide](https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios) covers the controls. For a long page, capture a readable paragraph at a time rather than shrinking the whole page into one image.
 
 If you are pointing your camera at a restaurant menu, our [menu translation guide]({{ '/blog/translate-menu-iphone/' | relative_url }}) covers that separate task.
+
+### What if Photos mixes up the lines?
+
+Imagine a screenshot with **Salida 08:10** above **Llegada 10:30**. Select one label and its time together. The departure is at 08:10 and the arrival is at 10:30. If you copy both columns at once, check that each time still sits beside the right label. Leave booking codes out of the selection.
+
+[Translate copied Spanish text into English (swap languages first)]({{ '/translate/english-to-spanish/' | relative_url }}).
 
 <h2 id="photos-live-text">1. Try Photos and Live Text first</h2>
 
