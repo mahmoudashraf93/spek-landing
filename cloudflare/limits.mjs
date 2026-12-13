@@ -6,6 +6,11 @@ export const LANGUAGES = [
   { code: 'en', name: 'English' },
   { code: 'es', name: 'Spanish' },
   { code: 'ar', name: 'Arabic' },
+  { code: 'zh-CN', name: 'Chinese (Simplified)' },
+  { code: 'fr', name: 'French' },
+  { code: 'it', name: 'Italian' },
+  { code: 'ja', name: 'Japanese' },
+  { code: 'ko', name: 'Korean' },
   { code: 'pt-PT', name: 'Portuguese (Portugal)' },
 ];
 
@@ -14,7 +19,7 @@ export function validTranslation(input) {
   if (Array.from(input.text).length > MAX_CHARS) return false;
   const codes = LANGUAGES.map(({ code }) => code);
   return codes.includes(input.source) && codes.includes(input.target)
-    && input.source !== input.target && (input.source === 'en' || input.target === 'en')
+    && input.source !== input.target
     && /^[0-9a-f-]{36}$/i.test(input.requestId || '')
     && typeof input.token === 'string' && input.token.length > 0 && input.token.length <= 2048;
 }

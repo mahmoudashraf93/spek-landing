@@ -1,0 +1,11 @@
+<section aria-labelledby="egyptian-examples">
+  <h2 id="egyptian-examples">Egyptian Arabic for the road</h2>
+  <p>These saved phrases use everyday Egyptian Arabic. The text box above uses general Arabic. Open a phrase to see it in English, Spanish and Simplified Chinese.</p>
+  {% for phrase in site.data.egyptian %}
+  <details class="phrase-card">
+    <summary><bdi lang="ar">{{ phrase.ar }}</bdi> · {{ phrase.en }}</summary>
+    <p lang="es">{{ phrase.es }}</p>
+    <p lang="zh-CN">{{ phrase.zh }}</p>
+  </details>
+  {% endfor %}
+</section>

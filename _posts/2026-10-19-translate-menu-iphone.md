@@ -7,7 +7,7 @@ title_lines:
   - your iPhone
 subtitle: "Point your camera at one dish at a time and keep the original name beside the price."
 date: 2026-10-19 00:00:00 +0300
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:53:04 +0200
 reading_time: 6
 cta_title: |-
   Bring a little understanding
@@ -60,6 +60,8 @@ Check that your menu’s language and the language you want to read are supporte
 ### What if the translated dish has the wrong price?
 
 Frame a single row of the menu. **小份** means a small portion and **大份** a large one. If two prices appear beside the same dish, check which size sits above each column. Keep the original photo so you can point to the dish and size together.
+
+[Translate a copied Chinese menu label by swapping languages]({{ '/translate/english-to-chinese/' | relative_url }}).
 
 <h2 id="apple-tools">Use Apple’s built-in tools</h2>
 

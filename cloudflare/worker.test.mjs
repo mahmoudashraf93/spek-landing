@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
-import { validTranslation, admit } from './limits.mjs';
+import { LANGUAGES, validTranslation, admit } from './limits.mjs';
 
 const baseline = { sessionMinute: 0, ipMinute: 0, sessionDay: 0, ipDay: 0, dayChars: 0, monthChars: 0 };
 const sample = (overrides = {}) => ({ text: 'Hello!', source: 'en', target: 'es', token: 'test-token', requestId: randomUUID(), ...overrides });
@@ -11,7 +11,14 @@ test('Unicode characters, empty input, and unsupported pairs are validated', () 
   assert.equal(validTranslation(sample({ text: '😀'.repeat(500) })), true);
   assert.equal(validTranslation(sample({ text: '😀'.repeat(501) })), false);
   assert.equal(validTranslation(sample({ text: '   ' })), false);
-  assert.equal(validTranslation(sample({ source: 'es', target: 'ar' })), false);
+  for (const {code: source} of LANGUAGES) {
+    for (const {code: target} of LANGUAGES) {
+      assert.equal(validTranslation(sample({ source, target })), source !== target);
+    }
+  }
+  assert.equal(validTranslation(sample({ source: 'ar', target: 'zh-CN' })), true);
+  assert.equal(validTranslation(sample({ target: 'arz' })), false);
+  assert.equal(validTranslation(sample({ source: 'xx' })), false);
   assert.equal(validTranslation(sample({ target: 'pt-PT' })), true);
 });
 
@@ -79,18 +86,18 @@ test('Turnstile success must match the site hostname and action', async () => {
 
 test('successful requests use NMT, return plain text and remaining allowance, and deduplicate', async () => {
   const { mf, mock } = runtime();
-  const session = randomUUID(), body = sample();
+  const session = randomUUID(), body = sample({ source: 'ar', target: 'zh-CN', text: 'مرحبا ووداعا' });
   let observed;
   try {
     verify(mock);
     mock.expect('https://translation.googleapis.com/language/translate/v2', async (request) => {
       observed = await request.json();
-      return { data: { translations: [{ translatedText: 'Hola &amp; adiós' }] } };
+      return { data: { translations: [{ translatedText: '你好 &amp; 再见' }] } };
     });
     const response = await translate(mf, body, { Cookie: `spek_session=${session}` });
     assert.equal(response.status, 200, `${await response.clone().text()} ${JSON.stringify(mock.pendingInterceptors())}`);
-    assert.deepEqual(observed, { q: body.text, source: 'en', target: 'es', format: 'text', model: 'nmt' });
-    assert.deepEqual(await response.json(), { translation: 'Hola & adiós', remaining: 9 });
+    assert.deepEqual(observed, { q: body.text, source: 'ar', target: 'zh-CN', format: 'text', model: 'nmt' });
+    assert.deepEqual(await response.json(), { translation: '你好 & 再见', remaining: 9 });
     assert.equal(response.headers.get('Cache-Control'), 'no-store');
     verify(mock);
     assert.equal((await translate(mf, body, { Cookie: `spek_session=${session}` })).status, 409);
