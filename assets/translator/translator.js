@@ -36,11 +36,11 @@
   }
   input.addEventListener('input', () => { invalidateOutput(); update(); });
   source.addEventListener('change', () => {
-    if (source.value === target.value || (source.value !== 'en' && target.value !== 'en')) target.value = source.value === 'en' ? 'es' : 'en';
+    if (source.value === target.value) target.value = source.value === 'en' ? 'es' : 'en';
     invalidateOutput(); update();
   });
   target.addEventListener('change', () => {
-    if (source.value === target.value || (source.value !== 'en' && target.value !== 'en')) source.value = target.value === 'en' ? 'es' : 'en';
+    if (source.value === target.value) source.value = target.value === 'en' ? 'es' : 'en';
     invalidateOutput(); update();
   });
   byId('swap-languages').addEventListener('click', () => {

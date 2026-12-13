@@ -12,9 +12,9 @@ layout: default
   <section class="translator-tool" aria-label="Text translator" data-translator data-source="{{ page.source | default: 'en' }}" data-target="{{ page.target | default: 'es' }}">
     <form id="translation-form">
       <div class="language-bar">
-        <div class="language-choice"><label for="source-language">From</label><select id="source-language" name="source"><option value="en">English</option><option value="es">Spanish</option><option value="ar">Arabic</option><option value="pt-PT">Portuguese (Portugal)</option></select></div>
+        <div class="language-choice"><label for="source-language">From</label><select id="source-language" name="source">{% include language-options.html %}</select></div>
         <button type="button" class="swap-button" id="swap-languages" aria-label="Swap languages"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="language-choice"><label for="target-language">To</label><select id="target-language" name="target"><option value="en">English</option><option value="es">Spanish</option><option value="ar">Arabic</option><option value="pt-PT">Portuguese (Portugal)</option></select></div>
+        <div class="language-choice"><label for="target-language">To</label><select id="target-language" name="target">{% include language-options.html %}</select></div>
       </div>
       <div class="translation-panels">
         <div class="translation-panel input-panel">
@@ -43,9 +43,15 @@ layout: default
     <a href="{{ '/translate/english-to-spanish/' | relative_url }}">English ↔ Spanish</a>
     <a href="{{ '/translate/english-to-arabic/' | relative_url }}">English ↔ Arabic</a>
     <a href="{{ '/translate/english-to-european-portuguese/' | relative_url }}">English ↔ European Portuguese</a>
+    {% assign tools = site.html_pages | where_exp: "item", "item.pair_label" | sort: "pair_label" %}
+    {% for tool in tools %}
+      <a href="{{ tool.url | relative_url }}">{{ tool.pair_label | escape }}</a>
+    {% endfor %}
   </nav>
 
-  <div class="translator-reading">{{ content }}</div>
+  <div class="translator-reading">{{ content }}
+    {% if page.source == 'ar' or page.target == 'ar' %}{% include egyptian-examples.html %}{% endif %}
+  </div>
   <aside class="translator-app" aria-labelledby="app-heading">
     <div><p class="eyebrow">Take the conversation with you</p><h2 id="app-heading">More than a text box.</h2><p>Speak, translate a photo, and choose supported country-specific language options with Spek for iPhone.</p><p class="app-disclosure">The iPhone app requires an active Spek Pro subscription for translation. The web translator above is free.</p></div>
     <a class="button" href="{{ site.appstore_link }}">Explore Spek for iPhone <img class="link-icon" src="{{ '/assets/icons/arrow-up-right.svg' | relative_url }}" width="18" height="18" alt="" aria-hidden="true"></a>

@@ -62,7 +62,7 @@ async function handle(request, env) {
   const ip = request.headers.get('CF-Connecting-IP');
   if (!ip) return failure('Unable to verify this connection.', 403);
   const input = await readBody(request).catch(() => null);
-  if (!validTranslation(input)) return failure(`Enter 1–${MAX_CHARS} characters and choose an English language pair.`, 400);
+  if (!validTranslation(input)) return failure(`Enter 1–${MAX_CHARS} characters and choose two different supported languages.`, 400);
   const day = new Date().toISOString().slice(0, 10);
   const digest = await ipDigest(ip, env.IP_HASH_SECRET, day);
   const ledger = env.USAGE.get(env.USAGE.idFromName('global-v1'));

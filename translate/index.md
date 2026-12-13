@@ -1,18 +1,18 @@
 ---
 layout: translator
 title: Free Online Text Translator
-description: Translate short messages between English and Spanish, Arabic, or European Portuguese for free. No account needed. Copy your translation in a few clicks.
+description: Translate short messages across nine languages, including English, Spanish, Arabic and Simplified Chinese for free. No account needed. Copy your translation in a few clicks.
 heading: Free online<br>text translator.
-intro: Translate the message, the question, the little things you want to say. Free online text translation between English and Spanish, Arabic, or European Portuguese.
+intro: Translate the message, the question, the little things you want to say. Free online text translation across nine languages, including English, Spanish, Arabic and Simplified Chinese.
 translator: true
-updated: 2026-10-30
+updated: 2026-12-13
 target: es
 ---
 ## How to translate your text
 
 Choose your languages, type or paste up to 500 characters, and press **Translate**. Complete the security check if one appears. Read your result, then use **Copy translation** to take it into a message or email. Use the swap button to translate in the other direction.
 
-Each pair includes English. The tool supports English with Spanish, Arabic, or Portuguese as used in Portugal. Choose the language you need before submitting; the web tool does not automatically detect it.
+Choose any two of English, Spanish, Arabic, Simplified Chinese, Japanese, Korean, French, Italian and European Portuguese. You can go straight from Arabic to Chinese or Spanish to Korean in one step. Arabic and Spanish use general language settings. Choose the language you need before submitting; the web tool does not automatically detect it.
 
 ## Made for everyday messages
 
