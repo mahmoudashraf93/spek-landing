@@ -7,7 +7,7 @@ title_lines:
 description: Compare Mexican Spanish translator options on iPhone with Apple, Google, SpanishDictionary and Spek. Understand regional wording, audio settings, and offline limits.
 subtitle: "Work out what a pickup message means in Mexico and when to check a regional word."
 date: 2026-10-22 01:15:12 +0300
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 6
 topic: Language & dialects
 feature: Mexican Spanish
@@ -67,7 +67,7 @@ Spek is our app. This guide compares documented features and workflows; we have 
 
 A friend writes **Paso por ti a las ocho**. In a pickup arrangement, that means “I’ll pick you up at eight.” If the meeting point is unclear, reply **¿En la entrada del hotel?** (“At the hotel entrance?”). A translation of **paso** alone misses the arrangement.
 
-[Paste the full Spanish message to read it in English (swap languages first)]({{ '/translate/english-to-spanish/' | relative_url }}).
+[Paste the full Spanish message to read it in English]({{ '/translate/spanish-to-english/' | relative_url }}).
 
 <h2 id="regional-settings">Three settings that can mean different things</h2>
 

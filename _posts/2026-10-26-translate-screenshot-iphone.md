@@ -7,7 +7,7 @@ title_lines:
 description: Translate a saved screenshot on iPhone with Photos, Apple Translate, Google Translate, or Spek. Follow the steps and fix missing Translate controls or unreadable text.
 subtitle: "Translate a saved screenshot in Photos, then try a smaller selection if a booking time or button label looks wrong."
 date: 2026-10-26 00:57:04 +0300
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 6
 topic: Everyday translation
 feature: Screenshots
@@ -64,7 +64,7 @@ If you are pointing your camera at a restaurant menu, our [menu translation guid
 
 Imagine a screenshot with **Salida 08:10** above **Llegada 10:30**. Select one label and its time together. The departure is at 08:10 and the arrival is at 10:30. If you copy both columns at once, check that each time still sits beside the right label. Leave booking codes out of the selection.
 
-[Translate copied Spanish text into English (swap languages first)]({{ '/translate/english-to-spanish/' | relative_url }}).
+[Translate copied Spanish text into English]({{ '/translate/spanish-to-english/' | relative_url }}).
 
 <h2 id="photos-live-text">1. Try Photos and Live Text first</h2>
 
