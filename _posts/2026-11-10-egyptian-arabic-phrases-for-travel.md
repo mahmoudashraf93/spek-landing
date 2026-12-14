@@ -30,6 +30,8 @@ sources:
 
 For a trip to Egypt, start with **ahlan** (“hello”), **shukran** (“thank you”), **law samaht** (“please / excuse me,” to a man), **bikaam da?** (“how much is this?”), and **ana mish faahim / faahma** (“I don't understand”). Keep the Arabic text alongside the reading aid so you can show it when pronunciation or listening gets difficult.
 
+Meeting your driver at the wrong gate? Keep this [Cairo ride pickup phrase card](/blog/cairo-ride-pickup-phrases/) handy.
+
 ## How do I ask “How much is this?” in Egypt?
 
 Point to one item and ask **ده بكام؟** (da bikaam?). For everything together, ask **كله بكام؟** (kollo bikaam?). If you speak Spanish, think “¿Cuánto cuesta esto?” versus “¿Cuánto cuesta todo?”. In Chinese, the same distinction is **这个多少钱？** versus **一共多少钱？**. The browser tool uses general Arabic, so keep these Egyptian lines handy.
