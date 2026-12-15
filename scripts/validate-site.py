@@ -34,7 +34,7 @@ class Page(HTMLParser):
         if tag == "script":
             if attrs.get("src"):
                 source = urlsplit(attrs["src"])
-                assert not source.netloc and source.path == "/assets/translator/translator.js" and "defer" in attrs, "Unexpected executable script"
+                assert not source.netloc and source.path in ("/assets/translator/translator.js", "/assets/acquisition.js") and "defer" in attrs, "Unexpected executable script"
             else:
                 assert attrs.get("type") == "application/ld+json", "Unexpected inline executable script"
                 self._script, self._data = True, ""
