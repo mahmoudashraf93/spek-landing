@@ -1,9 +1,9 @@
 ---
 title: "Egyptian Arabic translator apps for iPhone: what to choose"
-description: Compare Apple Translate, Google Translate, Egyptian Arabic Translator, and Spek for Egyptian Arabic on iPhone. Check dialect choices, voice, text, and offline needs.
+description: Compare Egyptian Masri Translator, Spek, Apple Translate and Google Translate on iPhone. Try three Cairo pickup examples to check spoken Egyptian Arabic.
 subtitle: "Use one Cairo meeting-point question to see how an app handles everyday Egyptian Arabic."
 date: 2026-10-20 14:19:29 +0300
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-15 19:00:00 +0200
 reading_time: 6
 topic: Language & dialects
 feature: Egyptian Arabic
@@ -39,6 +39,8 @@ sources:
     url: https://support.google.com/translate/answer/6142483?co=GENIE.Platform%3DiOS&hl=en
   - title: Egyptian Arabic Translator — developer’s App Store listing
     url: https://apps.apple.com/app/id6744645998
+  - title: Egyptian Masri Translator on the App Store
+    url: https://apps.apple.com/eg/app/egyptian-masri-translator/id6746264746
   - title: Spek on the App Store
     url: https://apps.apple.com/app/id6748774580
 ---
@@ -97,6 +99,10 @@ The app named [Egyptian Arabic Translator](https://apps.apple.com/app/id67446459
 
 **What to check:** these are the developer’s listed features, not results from our testing. Confirm that the current app handles your input format and translation direction, and check the purchase screen before subscribing. A free download does not mean every feature is free.
 
+<h3 id="masri">Egyptian Masri Translator for spoken and written Masri</h3>
+
+[Egyptian Masri Translator](https://apps.apple.com/eg/app/egyptian-masri-translator/id6746264746) is a separate app from Egyptian Arabic Translator. Its developer lists speech input, camera translation, audio playback and results in both Arabic script and Arabizi. This makes it worth trying if you want to hear the words and follow the Latin spelling at the same time.
+
 <h3 id="spek">Spek: country choices with a hold-to-speak workflow</h3>
 
 Spek is our app. It offers voice, text, and photo translation across many languages and regional varieties, including **Arabic (Egyptian)**. Its country choices also include varieties such as Moroccan Arabic and Mexican Spanish, alongside languages such as Japanese. This guide focuses on one use case within that broader coverage.
@@ -110,15 +116,19 @@ For an English-to-Egyptian-Arabic voice translation:
 
 **Why consider it:** the explicit country selection lets you request a regional variety, and its [photo workflow]({{ '/#photo-translation' | relative_url }}) provides another way to work with written text.
 
-**What to check:** Spek needs an internet connection and offers in-app purchases. Its dialect choice is not an independent accuracy guarantee. Check the [language and dialect choices]({{ '/#dialect-choices' | relative_url }}) and [App Store listing]({{ site.appstore_link }}) against your needs before paying.
+**What to check:** Translation in Spek requires internet access and a Spek Pro subscription. Its dialect choice is not an independent accuracy guarantee. Check the [language and dialect choices]({{ '/#dialect-choices' | relative_url }}) and [App Store listing]({{ site.appstore_link }}) against your needs before paying.
 
 <h2 id="check-the-result">Check an app with a few real situations</h2>
 
-Before choosing a paid option, try the same short tasks in the apps you are considering:
+Imagine you are meeting a driver in Cairo. A translation can sound fluent and still send the driver to the wrong gate. Try these three checks in Egyptian Masri Translator and Spek with the same speaker and the same phone.
 
-1. **English to Egyptian Arabic:** ask a simple travel question, such as where to buy a ticket.
-2. **Egyptian Arabic to English:** with permission, ask a fluent speaker to give a short everyday reply. Check both the recognized words and the translated meaning.
-3. **A follow-up with context:** ask the speaker to clarify a time or quantity. Check whether the app preserves the detail rather than just the general topic.
+These are sample inputs and the details to listen for. We have not run a head-to-head speech test. The feature descriptions above come from the product listings.
+
+1. **Meeting point.** Say “I’m in front of Gate 2.” Ask an Egyptian Arabic speaker to check that the result means in front of the gate, rather than inside it. The [Cairo pickup card](/blog/cairo-ride-pickup-phrases/) has an example.
+2. **Change of time.** Ask the speaker to say <span lang="ar" dir="rtl">هكون هناك الساعة خمسة ونص، مش خمسة.</span> Check for 5:30 as the new time. A result that keeps only 5:00 misses the correction.
+3. **Change of number.** Try <span lang="ar" dir="rtl">أنا عند بوابة تلاتة، مش اتنين.</span> The driver should go to Gate 3. Both numbers occur in the sentence, but only one is the destination.
+
+Keep the microphone language and translation direction consistent for each pair of attempts. Where the app displays the recognized words, check them before judging the translation. If the transcript already has the wrong gate, the error happened before translation.
 
 Have the speaker assess whether the wording is natural for the situation. Translating a result back to English can expose some mistakes, but it cannot prove that the Egyptian wording is correct. If you need Arabizi or text from an image, test those separately from speech.
 

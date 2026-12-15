@@ -5,7 +5,7 @@ description: How Spek handles your information, including translation data, acco
 ---
 # Privacy Policy
 
-Last updated: October 30, 2026
+Last updated: December 15, 2026
 
 Spek is provided by Mahmoud Ashraf. Contact [africanlord.apps@gmail.com](mailto:africanlord.apps@gmail.com) with privacy questions.
 
@@ -38,7 +38,7 @@ Spek includes Meta and TikTok SDKs for advertising measurement. Their data pract
 
 ## This website
 
-The website does not add advertising pixels, third-party fonts, or marketing analytics. The original usespek.com site is hosted on GitHub Pages until the hosting migration is completed. The Cloudflare review deployment and its free translator are hosted by Cloudflare. Hosting providers may process technical access information under their own privacy terms: [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Cloudflare](https://www.cloudflare.com/privacypolicy/).
+We use Cloudflare’s aggregate request counts to measure App Store clicks and resource downloads by public page and broad referral category. This measurement uses no cookies or personal identifiers. We do not send form entries or the referring URL in these events. Cloudflare processes technical request data to deliver the site. App Store links can include a page code so Apple can report campaign results in aggregate. See [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Free web translator
 
