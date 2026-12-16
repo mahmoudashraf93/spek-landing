@@ -4,7 +4,7 @@ title_lines: [Egyptian Arabic, phrases for travel]
 description: Useful Egyptian Arabic phrases for a trip to Egypt, with Arabic script and reading aids for greetings, prices and asking for help, plus speaker and listener gender notes.
 subtitle: "Ask a price in Cairo and recognise the difference between the price of one item and the total."
 date: 2026-11-10 01:56:37 +0200
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-16 09:00:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: Egypt
@@ -35,6 +35,8 @@ Meeting your driver at the wrong gate? Keep this [Cairo ride pickup phrase card]
 ## How do I ask “How much is this?” in Egypt?
 
 Point to one item and ask **ده بكام؟** (da bikaam?). For everything together, ask **كله بكام؟** (kollo bikaam?). If you speak Spanish, think “¿Cuánto cuesta esto?” versus “¿Cuánto cuesta todo?”. In Chinese, the same distinction is **这个多少钱？** versus **一共多少钱？**. The browser tool uses general Arabic, so keep these Egyptian lines handy.
+
+[Try Arabic to Simplified Chinese]({{ '/translate/arabic-to-chinese/' | relative_url }}).
 
 <h2 id="masri">Use everyday Egyptian Arabic for everyday exchanges</h2>
 
