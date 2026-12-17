@@ -4,6 +4,8 @@
   const appId = '6748774580';
   const campaigns = new Map(Object.entries({
     "/translate/english-to-arabic": "seo-english-to-arabic",
+    "/translate/arabic-to-chinese": "seo-arabic-to-chinese",
+    "/translate/spanish-to-chinese": "seo-spanish-to-chinese",
     "/translate/english-to-chinese": "seo-english-to-chinese",
     "/translate/english-to-european-portuguese": "seo-english-to-european-portuguese",
     "/translate/english-to-spanish": "seo-english-to-spanish",
