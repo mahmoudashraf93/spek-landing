@@ -8,7 +8,7 @@ title_lines:
 description: Translate a conversation on iPhone with Apple Translate, Google Translate, or Spek. Set up two languages, take turns, check speech recognition, and prepare for offline use.
 subtitle: "Ask one question, check what the phone heard and give the other person a clear turn to reply."
 date: 2026-10-29 01:26:06 +0300
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 6
 topic: Everyday translation
 feature: In-person conversations
@@ -70,6 +70,8 @@ This guide covers people talking together in the same place. For a phone call, F
 ### How can I avoid a mix-up over a number?
 
 “Which platform does the train to Kyoto leave from?” is easier to check on screen than a question about the platform, departure time and ticket price all at once. Wait for the reply, then show the number back to the speaker. If the station is noisy, type the destination and let the other person type the number.
+
+[Prepare a question in Japanese]({{ '/translate/english-to-japanese/' | relative_url }}).
 
 <h2 id="apple-conversation">Apple Translate: use Conversation and Face to Face</h2>
 
