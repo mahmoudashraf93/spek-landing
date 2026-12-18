@@ -3,16 +3,9 @@
 (() => {
   const appId = '6748774580';
   const campaigns = new Map(Object.entries({
-    "/translate/english-to-arabic": "seo-english-to-arabic",
-    "/translate/arabic-to-chinese": "seo-arabic-to-chinese",
-    "/translate/spanish-to-chinese": "seo-spanish-to-chinese",
-    "/translate/english-to-chinese": "seo-english-to-chinese",
-    "/translate/english-to-european-portuguese": "seo-english-to-european-portuguese",
-    "/translate/english-to-spanish": "seo-english-to-spanish",
     "/blog": "seo-blog",
     "/": "seo-home",
     "/translate": "seo-translate",
-    "/translate/spanish-to-english": "seo-spanish-to-english",
     "/blog/cairo-ride-pickup-phrases": "seo-cairo-ride-pickup-phrases",
     "/blog/chinese-phrases-for-travel": "seo-chinese-phrases-for-travel",
     "/blog/korean-phrases-for-travel": "seo-korean-phrases-for-travel",
@@ -30,6 +23,13 @@
     "/blog/egyptian-arabic-translator-iphone": "seo-egyptian-arabic-translator-iphone",
     "/blog/translate-menu-iphone": "seo-translate-menu-iphone"
   }));
+  // New language pairs ship independently. Only use the public canonical
+  // published by Jekyll, never a slug taken directly from a visitor's URL.
+  const canonical = document.querySelector('link[rel="canonical"]')?.href;
+  const pair = canonical?.match(/^https:\/\/usespek\.com\/translate\/([a-z]+(?:-[a-z]+)*-to-[a-z]+(?:-[a-z]+)*)\/$/)?.[1];
+  if (pair && pair.length <= 36) {
+    campaigns.set('/translate/' + pair, 'seo-' + pair);
+  }
   function channel() {
     if (!document.referrer) return 'direct';
     const host = new URL(document.referrer).hostname;
