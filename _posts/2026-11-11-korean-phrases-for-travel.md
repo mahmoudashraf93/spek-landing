@@ -4,7 +4,7 @@ title_lines: [Korean phrases, for travel, in South Korea]
 description: Basic Korean phrases for travel, with Hangul and romanization for polite greetings, prices, café requests and asking for help during a trip to South Korea.
 subtitle: "Spot the takeaway button on a kiosk and practise a polite request in Korean."
 date: 2026-11-11 09:04:58 +0200
-updated: 2026-12-13 20:30:00 +0200
+updated: 2026-12-13 20:54:00 +0200
 reading_time: 5
 topic: Travel phrases
 feature: South Korea
@@ -33,6 +33,8 @@ Polite wording is useful for a first meeting. Learn a complete expression with i
 ## How do I order takeaway in Korea?
 
 Look for **포장** (pojang) on the screen. At the counter, try **포장해 주세요** (pojanghae juseyo), “Please pack it to go.” If the cashier asks **포장이세요?**, they are checking whether you want takeaway. **네** (ne) means yes.
+
+[Write your order in Korean]({{ '/translate/english-to-korean/' | relative_url }}).
 
 <h2 id="polite">Learn polite greetings as whole phrases</h2>
 
