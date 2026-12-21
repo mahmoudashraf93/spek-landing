@@ -6,7 +6,7 @@ description: Translate English to Spanish online for free, or swap to Spanish to
 heading: English to Spanish<br>translator.
 intro: From a quick hello to a question on your travels. Translate short English messages into Spanish, or swap languages to understand the reply.
 translator: true
-updated: 2026-10-30
+updated: 2026-12-21
 target: es
 ---
 ## Translate English to Spanish online
@@ -17,7 +17,17 @@ Enter your English text in the left box, leave Spanish selected as the target, a
 
 Spanish wording can depend on who is speaking and who is being addressed. Include a complete sentence, and check whether the result uses a level of formality that suits the conversation. Names, numbers, and times deserve a second look before you send a message.
 
-This free tool offers Google's standard Spanish translation. It does not include a separate Mexican Spanish or Spain Spanish selector. For country-specific options in the iPhone app, read our [Mexican Spanish translator guide]({{ '/blog/mexican-spanish-translator-iphone/' | relative_url }}).
+## Can I translate English into Mexican Spanish here?
+
+This free tool translates into standard Spanish. There’s no Mexico setting in the web translator.
+
+For a pickup, try entering the whole message you want to send. “Can you pick me up at the main entrance at 6:15?” gives the translator a place and a time to work with.
+
+If the reply is *Ahorita llego*, you still need a time. In Mexico, *ahorita* can mean now, shortly or when someone can manage it, depending on the situation. You could ask **¿En cuántos minutos llegas?** (“How many minutes until you get here?”). Check the number in the reply before heading outside.
+
+[Diccionario del español de México on *ahorita*](https://dem.colmex.mx/Ver/ahorita)
+
+If you need a particular regional option, see [which iPhone translation apps offer Mexican Spanish]({{ '/blog/mexican-spanish-translator-iphone/' | relative_url }}).
 
 For common travel situations, explore our phrase guides for [Mexico]({{ '/blog/spanish-phrases-for-mexico/' | relative_url }}) and [Spain]({{ '/blog/spanish-phrases-for-travel-spain/' | relative_url }}).
 
